@@ -1,0 +1,11 @@
+torch
+transformers
+optimum
+datasets
+numpy
+pandas
+scikit-learn
+umap-learn
+matplotlib
+seaborn
+tqdm
